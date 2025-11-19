@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Formulário sobre vendas de PC</title>
+        <link rel="stylesheet" type="text/css" href="body.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <h2>Formulário sobre vendas de PC</h2>
+        <hr>
+        <form action="" method="post">
+            <label for="Pnome">Nome</label>
+            <input type="text" id="Pnome" name="Pnome"> 
+
+            <label for="Email">Email</label>
+            <input type="email" name="Email" required> 
+
+            <label for="Data de compra">Data de compra</label>
+            <input type="date" name="Data de compra"> 
+
+            <label for="Modelo de PC">Modelo de PC</label>
+            <select id="Modelo de PC" name="Modelo de PC">
+                <option value="PC Basico">PC Basico</option>
+                <option value="PC Gamer">PC Gamer</option>
+                <option value="PC Profissional">PC Profissional</option>
+            </select>
+            
+            <label for="Pagamento">Pagamento</label>
+            <input type="radio" name="Pagamento" value="Cartão de crédito"> Cartão de crédito
+            <input type="radio" name="Pagamento" value="Pix"> Pix
+            <input type="radio" name="Pagamento" value="Boleto"> Boleto
+
+            <label for="Quantidade">Quantidade</label>
+            <input type="number" name="Quantidade" min="1" max="100"> 
+            <input type="submit" value="Enviar">
+
+        </form>
+    </body>
+</html>
